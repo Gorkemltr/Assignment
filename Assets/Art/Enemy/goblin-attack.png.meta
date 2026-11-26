@@ -1,0 +1,810 @@
+fileFormatVersion: 2
+guid: 9ff99f3b03c20f24986475db0058cd45
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6500141166690056419
+    second: goblin-attack_0
+  - first:
+      213: 1243958931118128823
+    second: goblin-attack_1
+  - first:
+      213: -2447691114748863480
+    second: goblin-attack_2
+  - first:
+      213: 8884292674381509920
+    second: goblin-attack_3
+  - first:
+      213: 2161770516862477461
+    second: goblin-attack_4
+  - first:
+      213: 8496184179410421929
+    second: goblin-attack_5
+  - first:
+      213: 1860173211614189226
+    second: goblin-attack_6
+  - first:
+      213: 9123658895013398161
+    second: goblin-attack_7
+  - first:
+      213: -21955497947996205
+    second: goblin-attack_8
+  - first:
+      213: -6546516774331042251
+    second: goblin-attack_9
+  - first:
+      213: -2332444041590444795
+    second: goblin-attack_10
+  - first:
+      213: 6608985933145737307
+    second: goblin-attack_11
+  - first:
+      213: -8464041367594516050
+    second: goblin-attack_12
+  - first:
+      213: -3333631420133076382
+    second: goblin-attack_13
+  - first:
+      213: 8409401174380125686
+    second: goblin-attack_14
+  - first:
+      213: -89938839475977152
+    second: goblin-attack_15
+  - first:
+      213: 1289076440815343058
+    second: goblin-attack_16
+  - first:
+      213: -6393163875834807228
+    second: goblin-attack_17
+  - first:
+      213: -2332244368458809817
+    second: goblin-attack_18
+  - first:
+      213: 8875161083618404489
+    second: goblin-attack_19
+  - first:
+      213: -3305957763031543095
+    second: goblin-attack_20
+  - first:
+      213: -8059665196743254966
+    second: goblin-attack_21
+  - first:
+      213: -7704507982121446642
+    second: goblin-attack_22
+  - first:
+      213: -8012253640854502414
+    second: goblin-attack_23
+  - first:
+      213: -5816328680312349448
+    second: goblin-attack_24
+  - first:
+      213: -4137634722048509150
+    second: goblin-attack_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: goblin-attack_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 873
+        width: 298
+        height: 291
+      alignment: 9
+      pivot: {x: 0.4966, y: 0.1203}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e8347ea3f3253a50800000000000000
+      internalID: 6500141166690056419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin-attack_1
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 873
+        width: 298
+        height: 291
+      alignment: 9
+      pivot: {x: 0.4966, y: 0.1203}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7be787c9e0e634110800000000000000
+      internalID: 1243958931118128823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin-attack_2
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 873
+        width: 298
+        height: 291
+      alignment: 9
+      pivot: {x: 0.4966, y: 0.1203}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80c938946ed080ed0800000000000000
+      internalID: -2447691114748863480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin-attack_3
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 873
+        width: 298
+        height: 291
+      alignment: 9
+      pivot: {x: 0.4966, y: 0.1203}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0257d19cd195b4b70800000000000000
+      internalID: 8884292674381509920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin-attack_4
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 873
+        width: 298
+        height: 291
+      alignment: 9
+      pivot: {x: 0.4966, y: 0.1203}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 594208fd4d6200e10800000000000000
+      internalID: 2161770516862477461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin-attack_5
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 873
+        width: 298
+        height: 291
+      alignment: 9
+      pivot: {x: 0.4966, y: 0.1203}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a84d081f7288e570800000000000000
+      internalID: 8496184179410421929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin-attack_6
+      rect:
+        serializedVersion: 2
+        x: 1788
+        y: 873
+        width: 298
+        height: 291
+      alignment: 9
+      pivot: {x: 0.4966, y: 0.1203}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa616fa2ea9a0d910800000000000000
+      internalID: 1860173211614189226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin-attack_7
+      rect:
+        serializedVersion: 2
+        x: 2086
+        y: 873
+        width: 298
+        height: 291
+      alignment: 9
+      pivot: {x: 0.4966, y: 0.1203}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1964b110d6fbd9e70800000000000000
+      internalID: 9123658895013398161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin-attack_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 582
+        width: 298
+        height: 291
+      alignment: 9
+      pivot: {x: 0.4966, y: 0.1203}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3df51f7479ff1bff0800000000000000
+      internalID: -21955497947996205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin-attack_9
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 582
+        width: 298
+        height: 291
+      alignment: 9
+      pivot: {x: 0.4966, y: 0.1203}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 536bcddbda91625a0800000000000000
+      internalID: -6546516774331042251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin-attack_10
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 582
+        width: 298
+        height: 291
+      alignment: 9
+      pivot: {x: 0.4966, y: 0.1203}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50d6682808e71afd0800000000000000
+      internalID: -2332444041590444795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin-attack_11
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 582
+        width: 298
+        height: 291
+      alignment: 9
+      pivot: {x: 0.4966, y: 0.1203}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5884b6b0b5d7bb50800000000000000
+      internalID: 6608985933145737307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin-attack_12
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 582
+        width: 298
+        height: 291
+      alignment: 9
+      pivot: {x: 0.4966, y: 0.1203}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea14158783fa98a80800000000000000
+      internalID: -8464041367594516050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin-attack_13
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 582
+        width: 298
+        height: 291
+      alignment: 9
+      pivot: {x: 0.4966, y: 0.1203}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26213eeb2ef8cb1d0800000000000000
+      internalID: -3333631420133076382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin-attack_14
+      rect:
+        serializedVersion: 2
+        x: 1788
+        y: 582
+        width: 298
+        height: 291
+      alignment: 9
+      pivot: {x: 0.4966, y: 0.1203}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fd1eac20d134b470800000000000000
+      internalID: 8409401174380125686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin-attack_15
+      rect:
+        serializedVersion: 2
+        x: 2086
+        y: 582
+        width: 298
+        height: 291
+      alignment: 9
+      pivot: {x: 0.4966, y: 0.1203}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 044068d1a1970cef0800000000000000
+      internalID: -89938839475977152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin-attack_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 291
+        width: 298
+        height: 291
+      alignment: 9
+      pivot: {x: 0.4966, y: 0.1203}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d59f1f6138b3e110800000000000000
+      internalID: 1289076440815343058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin-attack_17
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 291
+        width: 298
+        height: 291
+      alignment: 9
+      pivot: {x: 0.4966, y: 0.1203}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44cb10ec35be647a0800000000000000
+      internalID: -6393163875834807228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin-attack_18
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 291
+        width: 298
+        height: 291
+      alignment: 9
+      pivot: {x: 0.4966, y: 0.1203}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72e7b988a1432afd0800000000000000
+      internalID: -2332244368458809817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin-attack_19
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 291
+        width: 298
+        height: 291
+      alignment: 9
+      pivot: {x: 0.4966, y: 0.1203}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9882271abf7ea2b70800000000000000
+      internalID: 8875161083618404489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin-attack_20
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 291
+        width: 298
+        height: 291
+      alignment: 9
+      pivot: {x: 0.4966, y: 0.1203}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c25f042ee0ee12d0800000000000000
+      internalID: -3305957763031543095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin-attack_21
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 291
+        width: 298
+        height: 291
+      alignment: 9
+      pivot: {x: 0.4966, y: 0.1203}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c1a8b9431562090800000000000000
+      internalID: -8059665196743254966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin-attack_22
+      rect:
+        serializedVersion: 2
+        x: 1788
+        y: 291
+        width: 298
+        height: 291
+      alignment: 9
+      pivot: {x: 0.4966, y: 0.1203}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e035d7c7fc6141590800000000000000
+      internalID: -7704507982121446642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin-attack_23
+      rect:
+        serializedVersion: 2
+        x: 2086
+        y: 291
+        width: 298
+        height: 291
+      alignment: 9
+      pivot: {x: 0.4966, y: 0.1203}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f3898ea3c1cec090800000000000000
+      internalID: -8012253640854502414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin-attack_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 298
+        height: 291
+      alignment: 9
+      pivot: {x: 0.4966, y: 0.1203}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fcd019a1ef384fa0800000000000000
+      internalID: -5816328680312349448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin-attack_25
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 0
+        width: 298
+        height: 291
+      alignment: 9
+      pivot: {x: 0.4966, y: 0.1203}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22bf9f5742b2496c0800000000000000
+      internalID: -4137634722048509150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b02214139c182904daaff698e5dd2fc8
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":298.0,"y":291.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.4966000020503998,"y":0.12030000239610672},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      goblin-attack_0: 6500141166690056419
+      goblin-attack_1: 1243958931118128823
+      goblin-attack_10: -2332444041590444795
+      goblin-attack_11: 6608985933145737307
+      goblin-attack_12: -8464041367594516050
+      goblin-attack_13: -3333631420133076382
+      goblin-attack_14: 8409401174380125686
+      goblin-attack_15: -89938839475977152
+      goblin-attack_16: 1289076440815343058
+      goblin-attack_17: -6393163875834807228
+      goblin-attack_18: -2332244368458809817
+      goblin-attack_19: 8875161083618404489
+      goblin-attack_2: -2447691114748863480
+      goblin-attack_20: -3305957763031543095
+      goblin-attack_21: -8059665196743254966
+      goblin-attack_22: -7704507982121446642
+      goblin-attack_23: -8012253640854502414
+      goblin-attack_24: -5816328680312349448
+      goblin-attack_25: -4137634722048509150
+      goblin-attack_3: 8884292674381509920
+      goblin-attack_4: 2161770516862477461
+      goblin-attack_5: 8496184179410421929
+      goblin-attack_6: 1860173211614189226
+      goblin-attack_7: 9123658895013398161
+      goblin-attack_8: -21955497947996205
+      goblin-attack_9: -6546516774331042251
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
